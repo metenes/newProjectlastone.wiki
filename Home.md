@@ -20,16 +20,17 @@ With this link, you can access the pdf version of the **works done part**:
 
 ###  **Zeynep Baş**
 
-*Week 21 February - 27 February: Template designs with other teammates. We decided on the design of the app logo and icons for buttons to reach other sections of the app.*
-*Week 28 February - 6 March: Presented home page and conclusion for the requirements presentation.*
+* Week 21 February - 27 February: Template designs with other teammates. We decided on the design of the app logo and icons for buttons to reach other 
+ sections of the app.
+* Week 28 February - 6 March: Presented home page and conclusion for the requirements presentation.*
 * Week 7 March - 13 March: Wrote home page and conclusion sections for the requirements report.*
 * Week 14 March - 20 March: revised necessary parts of the home page for the second version of the requirements report.*
-*Week 28 March - 3 April: Designs and explanations of the home page and recycle sections for the UI design report. Prepared and presented the home page and recycle sections for the UI design presentation.*
-*Week 11 April - 17 April: Discussed detailed design elements with teammates.*
-*Week 18 April - 24 April: Wrote about the home page and recycle sections of the app for the detailed design report.*
-*Week 25 April - 1 May: Implementation of home page and recycle classes. I wrote the necessary methods and variables for these classes as well as the xml files. We met to adjust our sections of the implementation to prepare for merging our sections.*
-*Week 2 May - 8 May:  Implemented the code for animating the gif image in the home page. Found some news and related articles for the news page. Fixed the errors in the home page and recycle classes.*
-*Week 9 May - 13 May: Made the suggested changes for the final version of the detailed design report. Reflections section of the detailed design report. Presented recycle, home page, profile and profile pop-ups in the final presentation.*
+* Week 28 March - 3 April: Designs and explanations of the home page and recycle sections for the UI design report. Prepared and presented the home page and recycle sections for the UI design presentation.*
+* Week 11 April - 17 April: Discussed detailed design elements with teammates.*
+* Week 18 April - 24 April: Wrote about the home page and recycle sections of the app for the detailed design report.*
+* Week 25 April - 1 May: Implementation of home page and recycle classes. I wrote the necessary methods and variables for these classes as well as the xml files. We met to adjust our sections of the implementation to prepare for merging our sections.*
+* Week 2 May - 8 May:  Implemented the code for animating the gif image in the home page. Found some news and related articles for the news page. Fixed the errors in the home page and recycle classes.*
+* Week 9 May - 13 May: Made the suggested changes for the final version of the detailed design report. Reflections section of the detailed design report. Presented recycle, home page, profile and profile pop-ups in the final presentation.*
 
 ###  **Doğa Özdemir**
 
