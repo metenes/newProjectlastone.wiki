@@ -6,24 +6,24 @@ With this link, you can access the pdf version of the **works done part**:
 ***
 
 ### **Dila Tosun**
-* 
-Week 21 February - 27 February: Template designs with other teammates. We decided on the design of the app logo and icons for buttons to reach other sections of the app. Designed the app logo and icons for buttons. 
-Week 28 February - 6 March: Edited the presentation headlines and design templates to be put. Presented introduction, motivation and news sections.
-Week 7 March - 13 March: Wrote introduction, motivation and news sections for the requirements report.
-Week 14 March - 20 March: Revised necessary parts of introduction, motivation and news for the second version of the requirements report.
-Week 28 March - 3 April: Wrote introduction, conclusion, name, password, profile picture, about us, monthly calculator and rank’s explanations in the user interface report. Prepared the slide templates for the presentation. Presented the aforementioned sections.
-Week 11 April - 17 April: Discussed detailed design elements with teammates.
-Week 18 April - 24 April: Wrote about the daily usage class, profile page, and about us sections of the app for the detailed design report. Prepared the UML diagram.
-Week 25 April - 1 May: Implementation of daily usage and profile classes. I wrote the necessary methods and variables for these classes as well as the xml files. We met to adjust our sections of the implementation to prepare for merging our sections. We also started writing the user class with Ahmet. I also finished the about us string.
-Week 2 May - 8 May:  Finalized the code of the daily usage and profile classes. Combined primary usage, secondary usage, monthly calculator parts in the daily usage main code. 
-Week 9 May - 13 May: Made the suggested changes for the final version of the detailed design report. Contributed to the reflections section of the detailed design report. Presented introduction, daily usage, main page, and conclusion in the final presentation.
-* 
+
+* Week 21 February - 27 February: Template designs with other teammates. We decided on the design of the app logo and icons for buttons to reach other sections of the app. Designed the app logo and icons for buttons. 
+* Week 28 February - 6 March: Edited the presentation headlines and design templates to be put. Presented introduction, motivation and news sections.
+*Week 7 March - 13 March: Wrote introduction, motivation and news sections for the requirements report.*
+* Week 14 March - 20 March: Revised necessary parts of introduction, motivation and news for the second version of the requirements report.
+*Week 28 March - 3 April: Wrote introduction, conclusion, name, password, profile picture, about us, monthly calculator and rank’s explanations in the user interface report. Prepared the slide templates for the presentation. Presented the aforementioned sections.*
+* Week 11 April - 17 April: Discussed detailed design elements with teammates.
+* Week 18 April - 24 April: Wrote about the daily usage class, profile page, and about us sections of the app for the detailed design report. Prepared the UML diagram.
+* Week 25 April - 1 May: Implementation of daily usage and profile classes. I wrote the necessary methods and variables for these classes as well as the xml files. We met to adjust our sections of the implementation to prepare for merging our sections. We also started writing the user class with Ahmet. I also finished the about us string.
+* Week 2 May - 8 May:  Finalized the code of the daily usage and profile classes. Combined primary usage, secondary usage, monthly calculator parts in the daily usage main code. 
+* Week 9 May - 13 May: Made the suggested changes for the final version of the detailed design report. Contributed to the reflections section of the detailed design report. Presented introduction, daily usage, main page, and conclusion in the final presentation.
+
 ###  **Zeynep Baş**
 
-Week 21 February - 27 February: Template designs with other teammates. We decided on the design of the app logo and icons for buttons to reach other sections of the app.
-Week 28 February - 6 March: Presented home page and conclusion for the requirements presentation.
-Week 7 March - 13 March: Wrote home page and conclusion sections for the requirements report.
-Week 14 March - 20 March: revised necessary parts of the home page for the second version of the requirements report.
+*Week 21 February - 27 February: Template designs with other teammates. We decided on the design of the app logo and icons for buttons to reach other sections of the app.*
+*Week 28 February - 6 March: Presented home page and conclusion for the requirements presentation.*
+* Week 7 March - 13 March: Wrote home page and conclusion sections for the requirements report.
+**Week 14 March - 20 March: revised necessary parts of the home page for the second version of the requirements report.**
 Week 28 March - 3 April: Designs and explanations of the home page and recycle sections for the UI design report. Prepared and presented the home page and recycle sections for the UI design presentation.
 Week 11 April - 17 April: Discussed detailed design elements with teammates.
 Week 18 April - 24 April: Wrote about the home page and recycle sections of the app for the detailed design report.
