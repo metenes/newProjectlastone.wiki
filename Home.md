@@ -1,12 +1,12 @@
-### **Welcome to the eCO2 project wiki!**
-With this link, you can access to the pdf version the works done part:
+# **Welcome to the eCO2 project wiki!**
+With this link, you can access the pdf version of the **works done part**:
 [Documentation of the works done (1).pdf](https://github.com/metenes/newProjectlastone/files/8691053/Documentation.of.the.works.done.1.pdf)
 
 ## **Works done with respect to the date by eCO2 group members **
 ***
 
-# **Dila Tosun**
-
+### **Dila Tosun**
+* 
 Week 21 February - 27 February: Template designs with other teammates. We decided on the design of the app logo and icons for buttons to reach other sections of the app. Designed the app logo and icons for buttons. 
 Week 28 February - 6 March: Edited the presentation headlines and design templates to be put. Presented introduction, motivation and news sections.
 Week 7 March - 13 March: Wrote introduction, motivation and news sections for the requirements report.
@@ -17,8 +17,8 @@ Week 18 April - 24 April: Wrote about the daily usage class, profile page, and a
 Week 25 April - 1 May: Implementation of daily usage and profile classes. I wrote the necessary methods and variables for these classes as well as the xml files. We met to adjust our sections of the implementation to prepare for merging our sections. We also started writing the user class with Ahmet. I also finished the about us string.
 Week 2 May - 8 May:  Finalized the code of the daily usage and profile classes. Combined primary usage, secondary usage, monthly calculator parts in the daily usage main code. 
 Week 9 May - 13 May: Made the suggested changes for the final version of the detailed design report. Contributed to the reflections section of the detailed design report. Presented introduction, daily usage, main page, and conclusion in the final presentation.
-
-# **Zeynep Baş**
+* 
+###  **Zeynep Baş**
 
 Week 21 February - 27 February: Template designs with other teammates. We decided on the design of the app logo and icons for buttons to reach other sections of the app.
 Week 28 February - 6 March: Presented home page and conclusion for the requirements presentation.
@@ -31,7 +31,7 @@ Week 25 April - 1 May: Implementation of home page and recycle classes. I wrote 
 Week 2 May - 8 May:  Implemented the code for animating the gif image in the home page. Found some news and related articles for the news page. Fixed the errors in the home page and recycle classes.
 Week 9 May - 13 May: Made the suggested changes for the final version of the detailed design report. Reflections section of the detailed design report. Presented recycle, home page, profile and profile pop-ups in the final presentation.
 
-# **Doğa Özdemir**
+###  **Doğa Özdemir**
 
 Week 21 February - 27 February: Template designs with other teammates. We decided on the design of the app logo and icons for buttons to reach other sections of the app.
 Week 28 February - 6 March: Prepared and presented the daily usage and profile page for the requirements presentation.
@@ -44,7 +44,7 @@ Week 25 April - 1 May : Prepared the solutions class and the corresponding xml f
 Week 2 May - 8 May: Found some of the articles and news for the news class. 
 Week 9 May - 15 May: Prepared news and articles class. Prepared the presentation for the final presentations in labs. Helped my groupmates Ahmet and Mete for the merging state. Helped fixing the necessary parts which were noncompatible with the rest of the code bits. Presented solutions, news & articles parts in the final presentation. Did the demo with my groupmate Ahmet. Added screenshots from the app for the second version of the detailed design report. Fixed the readme file.
 
-# **Ahmet Kaan Sever**
+### **Ahmet Kaan Sever**
 
 Week 21 February - 27 February: Decided on the project and started thinking on the sections of the project and briefly designed logos, icons and gui templates accordingly. Decided which platform the project will be on and learned what we will need to learn to implement the project.
 Week 28 February - 6 March: Edited the  presentation and decided on the headlines. Started thinking about which classes can be implemented. Wrote the requirements report.
@@ -57,7 +57,7 @@ Week 25 April - 1 May: Implemented the primary usage class and profile class wit
 Week 2 May - 8 May:  Finalized the code of the primary usage and profile classes. Decided that we should implement pop-ups.  Started implementing the database to the code with Mete.
 Week 9 May - 13 May: Made the suggested changes for the final version of the detailed design report. Worked on merging the codes and fixing the bugs with Mete and Doğa. Redesigned some parts of the database with Mete and made the final changes about the program.
 
-# **Mete Enes Yılmaz**
+###  **Mete Enes Yılmaz**
 
 Week 21 February - 27 February: Template designs with other teammates started.Icon and general appearance of the program GUI considered with teammates. 
 Week 28 February - 6 March: The presentation headlines and design templates are edited  to be put. Introduction, motivation and news sections are considered and presented.
